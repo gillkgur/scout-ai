@@ -1,4 +1,4 @@
-# Scout — Intelligent Job Search Assistant
+# ScoutAI — Intelligent Job Search Assistant
 
 Scout is a personal job-search assistant designed to simplify job discovery, capture opportunities, and organize the application process.
 
